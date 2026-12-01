@@ -1,0 +1,420 @@
+{
+ "run_at": "2026-12-01 22:54",
+ "site": "하나투어",
+ "first_run": false,
+ "has_price_changes": true,
+ "has_alert": true,
+ "notify": true,
+ "notify_reason": "가격/출발일 변동",
+ "counts": {
+  "price_changes": 7,
+  "new_dates": 23,
+  "removed_dates": 26,
+  "info_changes": 24
+ },
+ "price_changes": [
+  {
+   "depDay": "20261204",
+   "old": 529900,
+   "new": 499900,
+   "delta": -30000,
+   "code": "JKP443261204P0D"
+  },
+  {
+   "depDay": "20261208",
+   "old": 459900,
+   "new": 399900,
+   "delta": -60000,
+   "code": "JKP443261208P0D"
+  },
+  {
+   "depDay": "20261209",
+   "old": 459900,
+   "new": 439900,
+   "delta": -20000,
+   "code": "JKP443261209P0D"
+  },
+  {
+   "depDay": "20261210",
+   "old": 489900,
+   "new": 449900,
+   "delta": -40000,
+   "code": "JKP443261210P0D"
+  },
+  {
+   "depDay": "20261211",
+   "old": 529900,
+   "new": 499900,
+   "delta": -30000,
+   "code": "JKP443261211P0D"
+  },
+  {
+   "depDay": "20261212",
+   "old": 489900,
+   "new": 449900,
+   "delta": -40000,
+   "code": "JKP443261212P0D"
+  },
+  {
+   "depDay": "20261220",
+   "old": 459900,
+   "new": 399900,
+   "delta": -60000,
+   "code": "JKP443261220P0D"
+  }
+ ],
+ "new_dates": [
+  {
+   "depDay": "20270206",
+   "adtAmt": 689900
+  },
+  {
+   "depDay": "20270409",
+   "adtAmt": 599900
+  },
+  {
+   "depDay": "20270410",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270411",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270412",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270413",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270414",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270415",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270416",
+   "adtAmt": 599900
+  },
+  {
+   "depDay": "20270417",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270418",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270419",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270420",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270421",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270422",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270423",
+   "adtAmt": 599900
+  },
+  {
+   "depDay": "20270424",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270425",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270426",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270427",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270428",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270429",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270430",
+   "adtAmt": 599900
+  }
+ ],
+ "removed_dates": [
+  {
+   "depDay": "20261201",
+   "adtAmt": 459900
+  },
+  {
+   "depDay": "20261202",
+   "adtAmt": 459900
+  },
+  {
+   "depDay": "20261217",
+   "adtAmt": 489900
+  },
+  {
+   "depDay": "20270117",
+   "adtAmt": 429900
+  },
+  {
+   "depDay": "20270228",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270301",
+   "adtAmt": 669900
+  },
+  {
+   "depDay": "20270302",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270303",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270304",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270305",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270306",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270307",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270308",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270309",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270310",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270311",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270312",
+   "adtAmt": 549900
+  },
+  {
+   "depDay": "20270313",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270314",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270315",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270316",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270317",
+   "adtAmt": 479900
+  },
+  {
+   "depDay": "20270318",
+   "adtAmt": 499900
+  },
+  {
+   "depDay": "20270319",
+   "adtAmt": 569900
+  },
+  {
+   "depDay": "20270320",
+   "adtAmt": 529900
+  },
+  {
+   "depDay": "20270321",
+   "adtAmt": 479900
+  }
+ ],
+ "info_changes": [
+  {
+   "depDay": "20261210",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 15
+  },
+  {
+   "depDay": "20261210",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20261214",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 1
+  },
+  {
+   "depDay": "20261220",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 16
+  },
+  {
+   "depDay": "20261220",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20261224",
+   "field": "remaSeatCnt",
+   "old": 3,
+   "new": 0
+  },
+  {
+   "depDay": "20261226",
+   "field": "remaSeatCnt",
+   "old": 12,
+   "new": 11
+  },
+  {
+   "depDay": "20261227",
+   "field": "remaSeatCnt",
+   "old": 12,
+   "new": 10
+  },
+  {
+   "depDay": "20270104",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 10
+  },
+  {
+   "depDay": "20270104",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270106",
+   "field": "remaSeatCnt",
+   "old": 12,
+   "new": 8
+  },
+  {
+   "depDay": "20270107",
+   "field": "remaSeatCnt",
+   "old": 12,
+   "new": 7
+  },
+  {
+   "depDay": "20270109",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 12
+  },
+  {
+   "depDay": "20270109",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270110",
+   "field": "remaSeatCnt",
+   "old": 12,
+   "new": 10
+  },
+  {
+   "depDay": "20270112",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 19
+  },
+  {
+   "depDay": "20270114",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 3
+  },
+  {
+   "depDay": "20270114",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270115",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 13
+  },
+  {
+   "depDay": "20270115",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270205",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 4
+  },
+  {
+   "depDay": "20270205",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270226",
+   "field": "remaSeatCnt",
+   "old": 10,
+   "new": 12
+  },
+  {
+   "depDay": "20270226",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  }
+ ],
+ "products": {
+  "fukuoka-beppu-yufuin-4d": {
+   "label": "부산출발 부관훼리 후쿠오카/벳부/유후인 4일 (8명이상 출발확정, 온천호텔)",
+   "dates": 114,
+   "min_adt": 399900,
+   "max_adt": 689900
+  }
+ }
+}

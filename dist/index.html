@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103c42">
+  <meta name="description" content="부산 출발 하나투어 여행상품의 출발일별 가격과 좌석, 가격 변동 이력을 확인하세요.">
+  <title>항로 모니터 | 하나투어 상품 모니터</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script defer src="data-source.js"></script>
+  <script defer src="detail.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#departures">출발일별 가격으로 건너뛰기</a>
+  <header class="masthead">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="항로 모니터 처음으로">
+        <span class="brand-icon" aria-hidden="true"><i></i><b></b></span>
+        <strong>항로 모니터</strong>
+      </a>
+      <span class="brand-context">하나투어 상품 모니터</span>
+      <nav class="main-nav" aria-label="페이지 내 이동">
+        <a href="#departures">출발일별 가격</a>
+        <a href="#history">변동 이력</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="route-ticket" aria-labelledby="productName">
+      <div class="route-copy">
+        <div class="route-origin"><span class="mobile-source">하나투어</span><span class="port-symbol" aria-hidden="true"></span>부산 출발<span class="origin-divider" aria-hidden="true"></span>일본 규슈</div>
+        <h1 id="productName">후쿠오카·벳부·유후인 4일</h1>
+        <p id="productMeta">부관훼리 왕복<span aria-hidden="true">·</span>온천호텔<span aria-hidden="true">·</span>8명 이상 출발확정</p>
+        <label class="product-picker" id="productPicker" hidden>모니터링 상품 <select id="productSelect"></select></label>
+      </div>
+      <div class="route-art" role="img" aria-label="부관훼리가 부산에서 시모노세키로 운항하는 항로">
+        <div class="route-sun"></div>
+        <i class="horizon horizon-one"></i><i class="horizon horizon-two"></i>
+        <div class="sea"></div>
+        <div class="ferry" aria-hidden="true">
+          <i class="mast"></i><i class="funnel"></i><i class="deck-top"></i><i class="bridge"></i>
+          <i class="deck-windows"></i><i class="promenade"></i><i class="hull"></i><i class="waterline"></i>
+        </div>
+        <div class="route-line"><span>부산</span><i></i><span>시모노세키</span></div>
+      </div>
+    </section>
+
+    <div class="collection-strip">
+      <div class="collection-meta"><span id="sourceStatus" class="status" data-tone="neutral">수집 시각 확인 중</span><span>마지막 수집 <strong id="runTime">—</strong></span></div>
+      <button type="button" id="refreshBtn" class="refresh"><i aria-hidden="true">↻</i>다시 불러오기</button>
+    </div>
+    <p id="loadMessage" class="load-message" role="status" aria-live="polite">저장된 가격을 불러오는 중입니다.</p>
+    <noscript><p class="load-message">날짜별 가격과 이력을 확인하려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+    <section class="summary" aria-label="상품 가격 요약">
+      <div class="metric main-metric">
+        <div class="metric-label"><i class="metric-icon cost-icon" aria-hidden="true">₩</i>성인 최저가</div>
+        <strong class="metric-value" id="kpiMin">—</strong><p id="kpiMinNote"></p>
+      </div>
+      <div class="metric">
+        <div class="metric-label"><i class="metric-icon date-icon" aria-hidden="true"></i>추적 출발일</div>
+        <strong class="metric-value" id="kpiDates">—</strong><p id="kpiDatesNote"></p>
+      </div>
+      <div class="metric">
+        <div class="metric-label"><i class="metric-icon change-icon" aria-hidden="true"><b></b></i><span>최근 <span class="wide-only">수집 </span>가격 변동</span></div>
+        <strong class="metric-value" id="kpiChanges">—</strong><p id="kpiChangesNote"></p>
+      </div>
+    </section>
+
+    <section class="departures" id="departures" aria-labelledby="departuresTitle">
+      <div class="section-heading">
+        <h2 id="departuresTitle">출발일별 가격</h2>
+        <div class="view-switch" role="group" aria-label="출발일 표시 방식">
+          <button type="button" id="viewTable" aria-pressed="true" aria-controls="tableView"><i class="list-icon" aria-hidden="true"></i>목록</button>
+          <button type="button" id="viewCalendar" aria-pressed="false" aria-controls="calendarView"><i class="grid-icon" aria-hidden="true"></i>달력</button>
+        </div>
+      </div>
+      <div class="workspace">
+        <div class="listing">
+          <div class="filter-bar">
+            <label>출발월<select id="monthFilter"><option value="">전체 월</option></select></label>
+            <label>상태<select id="statusFilter"><option value="">전체 상태</option><option value="changed">최근 가격 변동</option><option value="confirmed">출발확정</option><option value="available">잔여석 있음</option></select></label>
+            <label>정렬<select id="sortOrder"><option value="date">출발일순</option><option value="price-asc">낮은 가격순</option><option value="price-desc">높은 가격순</option></select></label>
+          </div>
+          <div class="listing-intro"><span id="resultCount" aria-live="polite"></span><span>성인 1인 기준</span></div>
+          <div id="tableView" class="table-wrap">
+            <table class="departure-table">
+              <caption class="sr-only">출발일별 성인가, 잔여석, 출발 상태</caption>
+              <thead><tr><th scope="col">출발일</th><th scope="col">성인가</th><th scope="col">잔여석</th><th scope="col">출발 상태</th></tr></thead>
+              <tbody id="departureRows"></tbody>
+            </table>
+          </div>
+          <div id="calendarView" hidden></div>
+          <p id="noResults" class="empty" hidden>조건에 맞는 출발일이 없습니다. 출발월이나 상태를 바꿔 보세요.</p>
+          <div id="pagination" class="pagination" role="group" aria-label="출발일 페이지 이동"></div>
+        </div>
+        <aside class="detail" id="detailPanel" aria-label="선택한 출발일 상세" tabindex="-1">
+          <div class="detail-kicker"><i></i>선택한 출발일</div>
+          <div id="detailContent"><p class="muted">목록에서 출발일을 선택하세요.</p></div>
+          <a class="return-to-list" href="#departures">출발일 선택으로 돌아가기</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="history" id="history" aria-labelledby="historyTitle">
+      <div class="section-heading"><h2 id="historyTitle">변동 이력</h2><button type="button" id="exportCsv" class="more-button">전체 이력 CSV 저장</button></div>
+      <div class="history-card">
+        <h3>최근 수집 결과</h3>
+        <div id="lastChanges" class="last-changes"></div>
+        <div class="history-divider"></div>
+        <h3>누적 변동 기록</h3>
+        <div id="historyList" class="history-list"></div>
+        <button id="historyMore" type="button" class="more-button" hidden>이전 변동 더 보기</button>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span>항로 모니터</span><span>하나투어 상품 가격 이력</span></div></footer>
+</body>
+</html>

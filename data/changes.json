@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14 19:38",
+ "run_at": "2026-12-16 01:41",
  "site": "하나투어",
  "first_run": false,
  "has_price_changes": false,
@@ -8,64 +8,54 @@
  "notify_reason": "가격/출발일 변동",
  "counts": {
   "price_changes": 0,
-  "new_dates": 1,
-  "removed_dates": 5,
-  "info_changes": 3
+  "new_dates": 2,
+  "removed_dates": 3,
+  "info_changes": 2
  },
  "price_changes": [],
  "new_dates": [
   {
-   "depDay": "20270513",
-   "adtAmt": 619900
+   "depDay": "20270514",
+   "adtAmt": 579900
+  },
+  {
+   "depDay": "20270515",
+   "adtAmt": 469900
   }
  ],
  "removed_dates": [
   {
-   "depDay": "20261216",
-   "adtAmt": 459900
+   "depDay": "20261217",
+   "adtAmt": 489900
   },
   {
-   "depDay": "20261220",
-   "adtAmt": 399900
+   "depDay": "20270104",
+   "adtAmt": 419900
   },
   {
-   "depDay": "20261221",
-   "adtAmt": 459900
-  },
-  {
-   "depDay": "20270106",
-   "adtAmt": 459900
-  },
-  {
-   "depDay": "20270205",
-   "adtAmt": 689900
+   "depDay": "20270430",
+   "adtAmt": 639900
   }
  ],
  "info_changes": [
   {
    "depDay": "20261223",
    "field": "remaSeatCnt",
-   "old": 20,
-   "new": 19
+   "old": 19,
+   "new": 20
   },
   {
-   "depDay": "20270104",
+   "depDay": "20270226",
    "field": "remaSeatCnt",
    "old": 12,
    "new": 10
-  },
-  {
-   "depDay": "20270430",
-   "field": "remaSeatCnt",
-   "old": 6,
-   "new": 0
   }
  ],
  "products": {
   "fukuoka-beppu-yufuin-4d": {
    "label": "부산출발 부관훼리 후쿠오카/벳부/유후인 4일 (8명이상 출발확정, 온천호텔)",
-   "dates": 107,
-   "min_adt": 419900,
+   "dates": 106,
+   "min_adt": 429900,
    "max_adt": 699900
   }
  }

@@ -46,7 +46,7 @@
     "infAmt": 45990,
     "dcAmt": 0,
     "seatCnt": 20,
-    "remaSeatCnt": 17,
+    "remaSeatCnt": 15,
     "depDay": "20270112",
     "depTm": "2100",
     "arrDay": "20270115",
@@ -670,7 +670,7 @@
    },
    "20270222": {
     "saleProdCd": "JKP443270222P0D",
-    "saleProdNm": "후쿠오카/벳부/유후인  4일 #부관훼리 #선착순한정할인 #8명이상 출발확정 #온천호텔 #규슈핵심일정 #시모노세키 관광",
+    "saleProdNm": "[출발확정] 후쿠오카/벳부/유후인  4일 #부관훼리 #선착순한정할인 #8명이상 출발확정 #온천호텔 #규슈핵심일정 #시모노세키 관광",
     "adtAmt": 459900,
     "chdAmt": 459900,
     "infAmt": 45990,
@@ -681,8 +681,8 @@
     "depTm": "2100",
     "arrDay": "20270225",
     "arrTm": "0745",
-    "depFixYn": "N",
-    "bkngStatCd": "3",
+    "depFixYn": "Y",
+    "bkngStatCd": "4",
     "minDepNop": 8,
     "promCd": "072"
    },

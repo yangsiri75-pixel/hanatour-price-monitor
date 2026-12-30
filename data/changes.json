@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-30 12:26",
+ "run_at": "2026-12-30 23:58",
  "site": "하나투어",
  "first_run": false,
  "has_price_changes": false,
@@ -10,20 +10,32 @@
   "price_changes": 0,
   "new_dates": 0,
   "removed_dates": 0,
-  "info_changes": 2
+  "info_changes": 4
  },
  "price_changes": [],
  "new_dates": [],
  "removed_dates": [],
  "info_changes": [
   {
-   "depDay": "20270112",
+   "depDay": "20270118",
    "field": "remaSeatCnt",
-   "old": 17,
-   "new": 15
+   "old": 20,
+   "new": 4
   },
   {
-   "depDay": "20270222",
+   "depDay": "20270118",
+   "field": "depFixYn",
+   "old": "N",
+   "new": "Y"
+  },
+  {
+   "depDay": "20270201",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 12
+  },
+  {
+   "depDay": "20270201",
    "field": "depFixYn",
    "old": "N",
    "new": "Y"
